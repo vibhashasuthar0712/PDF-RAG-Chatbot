@@ -1,0 +1,37 @@
+# Core Application
+streamlit
+
+# LangChain Framework
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# Groq LLM Integration
+langchain-groq
+
+# Embeddings
+langchain-huggingface
+sentence-transformers
+transformers
+torch
+
+# Vector Database - ChromaDB
+chromadb
+langchain-chroma
+
+# Document Loaders
+pypdf
+python-docx
+beautifulsoup4
+requests
+
+# Data Handling
+numpy
+pandas
+
+# Environment Variables
+python-dotenv
+
+# Data Validation
+pydantic
